@@ -1,0 +1,80 @@
+.nav {
+    text-align: right;  
+    background-color: rgb(189, 151, 151);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.nav a {
+color: rgb(140, 102, 102);
+}
+
+.border {
+    background-color: rgb(50, 42, 42);
+    padding: 10px;
+}
+
+
+.menu {
+    background-color: rgb(66, 41, 48);
+    height: 200px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.menu h3{
+    text-align: center;
+    color: rgb(134, 109, 44);
+}
+
+.menuu {
+    background-color: rgb(78, 24, 24);
+    height: 200px;
+    padding-bottom: 10px;
+    text-align: center;
+
+}
+
+
+.menuu h3{
+    text-align: center;
+    color: rgb(134, 109, 44);
+}
+
+
+.menuuu {
+    background-color: #e5c926;
+    height: 200px;
+    text-align: center;
+}
+
+.menuuu h3 {
+    text-align: center;
+    color: rgb(134, 109, 44);
+
+}
+
+a:hover{
+    color: rgb(232, 232, 71);
+}
+
+.borderr {
+    background-color: rgb(189, 151, 151);
+    padding: 10px;
+}
+
+.rating {
+    text-align: center;
+    background-color: rgb(103, 38, 49);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.bg {
+    text-align: center;
+    background-color: rgb(69, 17, 17);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.bg p{
+    background-color: rgb(48, 41, 41);
+}
